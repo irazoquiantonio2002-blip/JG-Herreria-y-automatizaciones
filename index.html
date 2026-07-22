@@ -1,0 +1,2631 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J G Herrería y Automatizaciones | Portones Automáticos y Estructuras Metálicas en Nuevo León</title>
+    <meta name="description" content="Fabricación e instalación de portones automatizados, estructuras metálicas, protectores y puertas principales en Nuevo León. Cotización sin costo, garantía y servicio a domicilio en todo el estado.">
+    <meta name="keywords" content="herrería Nuevo León, portones automáticos Monterrey, automatización de portones, estructuras metálicas, protectores para ventanas, puertas principales, herrero Monterrey, JG Herrería">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jgherreria.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="J G Herrería y Automatizaciones | Portones Automáticos en Nuevo León">
+    <meta property="og:description" content="Portones automatizados, estructuras metálicas, protectores y puertas principales. Servicio en todo Nuevo León. Cotiza gratis.">
+    <meta property="og:locale" content="es_MX">
+
+    <!-- Favicon (icono, sin logotipo) -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23b5652f'/%3E%3Cg stroke='%23ffffff' stroke-width='9' stroke-linecap='round'%3E%3Cline x1='30' y1='22' x2='30' y2='78'/%3E%3Cline x1='50' y1='22' x2='50' y2='78'/%3E%3Cline x1='70' y1='22' x2='70' y2='78'/%3E%3C/g%3E%3C/svg%3E">
+
+    <!-- Preconnects -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Tailwind (utility layer only) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* ============================================================
+           DESIGN TOKENS — paleta J G Herrería y Automatizaciones
+           (acero/grafito + cobre-óxido, inspirada en portones de
+            aluminio oscuro con paneles de madera del branding)
+        ============================================================ */
+        :root {
+            /* ── Fondos: gris cálido tipo concreto/acero ── */
+            --bg:            #f3f1ec;
+            --bg-2:          #ebe8e1;
+            --bg-3:          #e2dfd6;
+            --bg-4:          #d7d3c6;
+
+            /* Primario: cobre / óxido (paneles de madera + acento cálido) */
+            --maroon:        #b5652f;
+            --maroon-hover:  #9c5427;
+            --maroon-dim:    rgba(181,101,47,0.08);
+            --maroon-border: rgba(181,101,47,0.22);
+
+            /* Secundario: acero grafito / azul-gris (portón metálico) */
+            --silver:        #4d5b68;
+            --silver-light:  #8b97a1;
+            --silver-dim:    rgba(77,91,104,0.16);
+
+            /* Tipografía */
+            --ink:           #202a33;
+            --ink-2:         #3a4650;
+            --ink-3:         #6b7680;
+
+            /* Bordes */
+            --border:        rgba(32,42,51,0.10);
+            --border-light:  rgba(32,42,51,0.06);
+
+            --white:         #FFFFFF;
+
+            --radius-sm:    0.75rem;
+            --radius-md:    1.25rem;
+            --radius-lg:    1.75rem;
+            /* Strong easing curves — Emil Kowalski */
+            --ease-out:     cubic-bezier(0.23, 1, 0.32, 1);
+            --ease-in-out:  cubic-bezier(0.77, 0, 0.175, 1);
+            --ease-snappy:  cubic-bezier(0.25, 0, 0, 1);
+        }
+
+        /* ============================================================
+           RESET & BASE
+        ============================================================ */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { font-size: 16px; scroll-behavior: auto; }
+
+        body {
+            background: var(--bg);
+            color: var(--ink);
+            font-family: 'DM Sans', system-ui, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+        }
+
+        /* Lenis */
+        html.lenis { height: auto; }
+        .lenis.lenis-smooth { scroll-behavior: auto; }
+        .lenis.lenis-stopped { overflow: hidden; }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: var(--bg-2); }
+        ::-webkit-scrollbar-thumb { background: var(--silver-light); border-radius: 2px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--maroon); }
+
+        /* ============================================================
+           GRAIN TEXTURE
+        ============================================================ */
+        #grain {
+            position: fixed;
+            inset: -50%;
+            width: 200%;
+            height: 200%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 9990;
+            animation: grain 0.4s steps(1) infinite;
+            opacity: 0.45;
+        }
+
+        @keyframes grain {
+            0%   { transform: translate(0, 0) scale(1.02); }
+            10%  { transform: translate(-5%, -10%) scale(1.02); }
+            20%  { transform: translate(-15%, 5%) scale(1.02); }
+            30%  { transform: translate(7%, -15%) scale(1.02); }
+            40%  { transform: translate(-5%, 20%) scale(1.02); }
+            50%  { transform: translate(-15%, 8%) scale(1.02); }
+            60%  { transform: translate(15%, 0%) scale(1.02); }
+            70%  { transform: translate(0%, 15%) scale(1.02); }
+            80%  { transform: translate(3%, 25%) scale(1.02); }
+            90%  { transform: translate(-10%, 8%) scale(1.02); }
+            100% { transform: translate(0, 0) scale(1.02); }
+        }
+
+        /* ============================================================
+           LOADER
+        ============================================================ */
+        #loader {
+            position: fixed;
+            inset: 0;
+            background: #000;
+            z-index: 9980;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        #loader-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0;
+            position: relative;
+            z-index: 3;
+        }
+
+        #loader-line-v {
+            width: 1px;
+            height: 0;
+            background: linear-gradient(to bottom, transparent, var(--maroon), transparent);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Icono de marca (reemplaza el logotipo — no se proporcionó archivo de logo) */
+        #loader-logo {
+            width: 96px;
+            height: 96px;
+            border-radius: 1.5rem;
+            background: linear-gradient(135deg, var(--maroon), var(--maroon-hover));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: #fff;
+            opacity: 0;
+            transform: scale(0.82);
+            filter: blur(12px) brightness(1.05);
+            margin-bottom: 2rem;
+            box-shadow: 0 14px 40px rgba(0,0,0,0.4);
+        }
+
+        #loader-firm {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.65rem;
+            letter-spacing: 0.55em;
+            color: var(--maroon);
+            text-transform: uppercase;
+            opacity: 0;
+            transform: translateY(8px);
+            margin-bottom: 1.75rem;
+        }
+
+        #loader-bar-wrap {
+            width: 160px;
+            height: 1px;
+            background: rgba(181,101,47,0.18);
+            overflow: hidden;
+            opacity: 0;
+        }
+
+        #loader-bar-fill {
+            height: 100%;
+            width: 100%;
+            background: var(--maroon);
+            transform: scaleX(0);
+            transform-origin: left;
+        }
+
+        .loader-panel {
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            background: #000;
+            z-index: 2;
+        }
+        .loader-panel-top    { top: 0; }
+        .loader-panel-bottom { bottom: 0; }
+
+        /* ============================================================
+           BRAND ICON — usado en navbar, tarjeta "nosotros" y footer
+           en lugar de un logotipo (no se compartió archivo de logo)
+        ============================================================ */
+        .brand-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 0.85rem;
+            background: linear-gradient(135deg, var(--maroon), var(--maroon-hover));
+            color: #fff;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+            box-shadow: 0 6px 18px rgba(32,42,51,0.22);
+            transition: transform 0.5s cubic-bezier(0.4,0,0.2,1),
+                        box-shadow 0.3s ease;
+            transform-origin: left center;
+        }
+
+        .nav-brand:hover .brand-badge {
+            box-shadow: 0 8px 24px rgba(181,101,47,0.35);
+        }
+
+        #navbar.scrolled .nav-brand .brand-badge {
+            transform: scale(0.84);
+        }
+
+        .brand-badge--sm {
+            width: 38px;
+            height: 38px;
+            border-radius: 0.65rem;
+            font-size: 0.95rem;
+            opacity: 0.85;
+            transition: opacity 0.3s;
+        }
+
+        .footer-brand:hover .brand-badge--sm { opacity: 1; }
+
+        /* ============================================================
+           CUSTOM CURSOR  (desktop only)
+        ============================================================ */
+        .c-dot,
+        .c-ring {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9970;
+            top: 0; left: 0;
+        }
+
+        .c-dot {
+            width: 6px;
+            height: 6px;
+            background: var(--maroon);
+            border-radius: 50%;
+            transition: transform 0.08s;
+        }
+
+        .c-ring {
+            width: 38px;
+            height: 38px;
+            border: 1px solid rgba(181,101,47,0.5);
+            box-shadow: 0 0 0 0 rgba(181,101,47,0);
+            transition: box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+
+        .c-ring.is-hover {
+            border-color: var(--maroon);
+            box-shadow: 0 0 0 12px rgba(181,101,47,0.08);
+        }
+
+        /* ============================================================
+           SCROLL PROGRESS
+        ============================================================ */
+        #scroll-progress {
+            position: fixed;
+            top: 0; left: 0;
+            height: 2px;
+            width: 100%;
+            background: linear-gradient(to right, var(--maroon), var(--maroon-hover), var(--silver));
+            z-index: 9960;
+            transform: scaleX(0);
+            transform-origin: left;
+        }
+
+        /* ============================================================
+           NAVBAR
+        ============================================================ */
+        #navbar {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 900;
+            padding: 1.25rem 0;
+            transition: background 0.5s cubic-bezier(0.4,0,0.2,1),
+                        border-color 0.5s cubic-bezier(0.4,0,0.2,1);
+            border-bottom: 1px solid transparent;
+        }
+
+        #navbar.scrolled {
+            background: rgba(243,241,236,0.93);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-bottom-color: var(--border);
+        }
+
+        .nav-inner {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0 2.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.875rem;
+            text-decoration: none;
+        }
+
+        .nav-brand-text { display: flex; flex-direction: column; }
+
+        .nav-brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--ink);
+            line-height: 1.1;
+            letter-spacing: 0.02em;
+        }
+
+        .nav-brand-sub {
+            font-size: 0.58rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--ink-3);
+            margin-top: 0.18rem;
+        }
+
+        nav.nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2.5rem;
+        }
+
+        nav.nav-links a {
+            color: var(--ink-3);
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 400;
+            letter-spacing: 0.02em;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        nav.nav-links a:not(.nav-btn)::after {
+            content: '';
+            position: absolute;
+            bottom: -4px; left: 0;
+            width: 100%; height: 1px;
+            background: var(--maroon);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.32s cubic-bezier(0.25,0,0,1);
+        }
+
+        nav.nav-links a:not(.nav-btn):hover { color: var(--ink); }
+        nav.nav-links a:not(.nav-btn):hover::after { transform: scaleX(1); }
+
+        .nav-btn {
+            padding: 0.58rem 1.5rem;
+            border: 1px solid var(--maroon-border);
+            border-radius: 100px;
+            color: var(--maroon) !important;
+            font-size: 0.8rem !important;
+            letter-spacing: 0.06em;
+            transition: background 0.28s var(--ease-out),
+                        color 0.28s var(--ease-out),
+                        border-color 0.28s var(--ease-out),
+                        transform 0.14s var(--ease-out) !important;
+            white-space: nowrap;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .nav-btn:hover {
+                background: var(--maroon) !important;
+                color: #fff !important;
+                border-color: var(--maroon) !important;
+            }
+        }
+
+        .nav-btn:active { transform: scale(0.96) !important; }
+
+        .nav-btn::after { display: none !important; }
+
+        /* Hamburger */
+        #nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 6px;
+        }
+
+        #nav-toggle span {
+            display: block;
+            width: 22px;
+            height: 1px;
+            background: var(--white);
+            transition: transform 0.4s var(--ease-in-out),
+                        opacity 0.3s var(--ease-out),
+                        width 0.3s var(--ease-out);
+        }
+
+        #nav-toggle.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+        #nav-toggle.open span:nth-child(2) { opacity: 0; width: 0; }
+        #nav-toggle.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+        /* ============================================================
+           MOBILE MENU
+        ============================================================ */
+        #mobile-menu {
+            position: fixed;
+            inset: 0;
+            background: rgba(20,24,28,0.97);
+            backdrop-filter: blur(30px);
+            z-index: 850;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 2.25rem;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+
+        #mobile-menu.open {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .mob-link {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.25rem;
+            font-weight: 500;
+            color: var(--white);
+            text-decoration: none;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: color 0.3s;
+        }
+
+        .mob-link:hover { color: var(--maroon); }
+
+        #mobile-menu.open .mob-link {
+            animation: mobLinkIn 0.5s cubic-bezier(0.25,0,0,1) forwards;
+        }
+        #mobile-menu.open .mob-link:nth-child(1) { animation-delay: 0.08s; }
+        #mobile-menu.open .mob-link:nth-child(2) { animation-delay: 0.13s; }
+        #mobile-menu.open .mob-link:nth-child(3) { animation-delay: 0.18s; }
+        #mobile-menu.open .mob-link:nth-child(4) { animation-delay: 0.23s; }
+
+        @keyframes mobLinkIn {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ============================================================
+           SHARED LAYOUT
+        ============================================================ */
+        .wrap {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0 2.5rem;
+        }
+
+        .sec-tag {
+            display: inline-block;
+            font-size: 0.67rem;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--maroon);
+            margin-bottom: 1.125rem;
+        }
+
+        /* ============================================================
+           HERO
+        ============================================================ */
+        #inicio {
+            height: 100dvh;
+            min-height: 700px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Fotografía real de fondo (Unsplash) — portón metálico automatizado.
+           Capa puramente decorativa: no altera el grid ni la estructura. */
+        .hero-bg-photo {
+            position: absolute;
+            inset: 0;
+            background-image: url('https://images.unsplash.com/photo-1645005049035-c35644b627ba?auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center 62%;
+            opacity: 0.14;
+            filter: grayscale(0.35) contrast(1.08);
+            pointer-events: none;
+        }
+
+        #hero-canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            opacity: 0.55;
+        }
+
+        .hero-vignette {
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 70% 70% at 50% 50%, transparent 0%, rgba(243,241,236,0.55) 100%),
+                linear-gradient(to bottom, rgba(243,241,236,0.2) 0%, transparent 20%, transparent 80%, rgba(243,241,236,0.3) 100%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            max-width: 940px;
+            padding: 0 2rem;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.625rem;
+            padding: 0.425rem 1.125rem;
+            border: 1px solid var(--maroon-border);
+            border-radius: 100px;
+            background: var(--maroon-dim);
+            font-size: 0.67rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--maroon);
+            margin-bottom: 2.75rem;
+        }
+
+        .badge-dot {
+            width: 5px; height: 5px;
+            background: var(--maroon);
+            border-radius: 50%;
+            flex-shrink: 0;
+            animation: bdot 2.2s ease-in-out infinite;
+        }
+
+        @keyframes bdot {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50%       { opacity: 0.4; transform: scale(0.7); }
+        }
+
+        .hero-h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 9vw, 8.5rem);
+            font-weight: 600;
+            line-height: 1.08;
+            letter-spacing: -0.025em;
+            margin-bottom: 1.875rem;
+        }
+
+        .hero-line { display: block; overflow: hidden; }
+
+        .hero-line-inner {
+            display: block;
+        }
+
+        .g-gold { color: var(--maroon); }
+
+        .hero-p {
+            font-size: 1.0625rem;
+            line-height: 1.78;
+            color: var(--ink-3);
+            font-weight: 300;
+            max-width: 620px;
+            margin: 0 auto 3rem;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-gold {
+            padding: 0.9rem 2.25rem;
+            background: var(--maroon);
+            color: #FFFFFF;
+            border-radius: 100px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            text-decoration: none;
+            transition: background 0.28s var(--ease-out),
+                        transform 0.16s var(--ease-out),
+                        box-shadow 0.28s var(--ease-out);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .btn-gold:hover {
+                background: var(--maroon-hover);
+                box-shadow: 0 12px 32px rgba(181,101,47,0.28);
+                transform: translateY(-2px);
+            }
+        }
+
+        .btn-gold:active { transform: scale(0.97); }
+
+        .btn-ghost {
+            padding: 0.9rem 2.25rem;
+            background: transparent;
+            color: var(--ink);
+            border: 1px solid var(--border);
+            border-radius: 100px;
+            font-size: 0.875rem;
+            font-weight: 400;
+            text-decoration: none;
+            transition: border-color 0.28s var(--ease-out),
+                        background 0.28s var(--ease-out),
+                        transform 0.16s var(--ease-out);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .btn-ghost:hover {
+                border-color: var(--maroon-border);
+                background: var(--maroon-dim);
+                color: var(--maroon);
+                transform: translateY(-2px);
+            }
+        }
+
+        .btn-ghost:active { transform: scale(0.97); }
+
+        .hero-scroll {
+            position: absolute;
+            bottom: 2.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.625rem;
+        }
+
+        .hero-scroll-label {
+            font-size: 0.62rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--maroon);
+        }
+
+        .hero-scroll-line {
+            width: 1px;
+            height: 50px;
+            background: linear-gradient(to bottom, var(--maroon), transparent);
+            animation: scrlLine 2s ease-in-out infinite;
+        }
+
+        @keyframes scrlLine {
+            0%   { transform: scaleY(0); transform-origin: top; }
+            50%  { transform: scaleY(1); transform-origin: top; }
+            51%  { transform: scaleY(1); transform-origin: bottom; }
+            100% { transform: scaleY(0); transform-origin: bottom; opacity: 0; }
+        }
+
+        /* ============================================================
+           MARQUEE / TICKER
+        ============================================================ */
+        #ticker {
+            overflow: hidden;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: var(--bg-2);
+            padding: 1.125rem 0;
+            position: relative;
+            z-index: 10;
+        }
+
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: tickerMove 28s linear infinite;
+        }
+
+        #ticker:hover .ticker-track { animation-play-state: paused; }
+
+        .ticker-item {
+            padding: 0 2.5rem;
+            font-size: 0.7rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--ink-3);
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            gap: 0.875rem;
+            flex-shrink: 0;
+        }
+
+        .ticker-sep {
+            width: 4px; height: 4px;
+            background: var(--maroon);
+            border-radius: 50%;
+            flex-shrink: 0;
+            opacity: 0.7;
+        }
+
+        @keyframes tickerMove {
+            from { transform: translateX(0); }
+            to   { transform: translateX(-50%); }
+        }
+
+        /* ============================================================
+           STATS BAR
+        ============================================================ */
+        #stats {
+            background: var(--bg);
+            padding: 5rem 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+        }
+
+        .stat-cell {
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            position: relative;
+        }
+
+        .stat-cell:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: 0; top: 25%; bottom: 25%;
+            width: 1px;
+            background: var(--border);
+        }
+
+        .stat-num {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 3.25rem;
+            font-weight: 600;
+            color: var(--ink);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-num .g { color: var(--maroon); }
+
+        .stat-lbl {
+            font-size: 0.67rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--ink-3);
+        }
+
+        /* ============================================================
+           ABOUT / NOSOTROS
+        ============================================================ */
+        #nosotros {
+            padding: 10rem 0;
+            background: var(--bg-2);
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 7rem;
+            align-items: center;
+        }
+
+        /* Visual card */
+        .about-visual { position: relative; }
+
+        .about-card {
+            background: var(--bg-3);
+            border: 1px solid var(--maroon-border);
+            border-radius: var(--radius-lg);
+            padding: 3.5rem 2.75rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-card::before {
+            content: '';
+            position: absolute;
+            top: -80%; left: -80%;
+            width: 260%; height: 260%;
+            background: radial-gradient(circle at center, rgba(181,101,47,0.05) 0%, transparent 55%);
+            pointer-events: none;
+        }
+
+        .about-card::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--maroon-border), transparent);
+        }
+
+        /* Icono de marca ampliado — reemplaza el logotipo dentro de la tarjeta */
+        .about-logo {
+            width: 108px;
+            height: 108px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2.5rem;
+            border-radius: 1.75rem;
+            background: linear-gradient(135deg, var(--maroon), var(--maroon-hover));
+            color: #fff;
+            font-size: 2.6rem;
+            box-shadow: 0 10px 34px rgba(32,42,51,0.24);
+            transition: box-shadow 0.4s, transform 0.4s;
+        }
+
+        .about-card:hover .about-logo {
+            box-shadow: 0 14px 44px rgba(181,101,47,0.32);
+            transform: translateY(-3px);
+        }
+
+        .about-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--ink);
+            margin-bottom: 0.25rem;
+        }
+
+        .about-role {
+            font-size: 0.7rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--maroon);
+            margin-bottom: 1.75rem;
+        }
+
+        .about-divider {
+            width: 3rem; height: 1px;
+            background: var(--maroon-border);
+            margin: 0 auto 1.75rem;
+        }
+
+        .ced-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1.25rem;
+            background: var(--bg-2);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--ink-2);
+            letter-spacing: 0.06em;
+        }
+
+        .ced-badge strong { color: var(--ink); font-weight: 500; }
+
+        /* Floating rings */
+        .about-ring {
+            position: absolute;
+            border-radius: 50%;
+            border: 1px solid var(--maroon-border);
+            pointer-events: none;
+        }
+        .about-ring-1 { width: 220px; height: 220px; bottom: -3.5rem; right: -3.5rem; opacity: 0.12; }
+        .about-ring-2 { width: 140px; height: 140px; top: -3rem; left: -3rem; opacity: 0.08; }
+
+        /* About content */
+        .about-h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 3.5vw, 3.25rem);
+            font-weight: 600;
+            line-height: 1.22;
+            color: var(--ink);
+            margin-bottom: 2rem;
+        }
+
+        .about-h2 em { color: var(--maroon); font-style: italic; }
+
+        .about-p {
+            font-size: 1.0625rem;
+            line-height: 1.82;
+            color: var(--ink-3);
+            font-weight: 300;
+            margin-bottom: 1.375rem;
+        }
+
+        .about-p strong { color: var(--ink); font-weight: 400; }
+        .about-p .g { color: var(--maroon); font-weight: 500; }
+
+        .about-stats-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 3rem;
+            padding-top: 3rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .about-stat-val {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.25rem;
+            font-weight: 600;
+            color: var(--ink);
+            line-height: 1;
+            margin-bottom: 0.4rem;
+        }
+
+        .about-stat-lbl {
+            font-size: 0.67rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--ink-3);
+        }
+
+        /* ============================================================
+           SERVICES / ESPECIALIDADES
+        ============================================================ */
+        #especialidades {
+            padding: 10rem 0;
+            background: var(--bg);
+        }
+
+        .sec-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 4.5rem;
+            gap: 2rem;
+        }
+
+        .sec-h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 4vw, 3.75rem);
+            font-weight: 600;
+            color: var(--ink);
+            line-height: 1.15;
+        }
+
+        .sec-h2-sub {
+            font-size: 1rem;
+            color: var(--ink-3);
+            font-weight: 300;
+            max-width: 340px;
+            line-height: 1.7;
+            flex-shrink: 0;
+        }
+
+        /* Bento grid */
+        .bento {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto auto;
+            gap: 1.25rem;
+        }
+
+        .bento-card {
+            background: var(--bg-3);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 2.5rem;
+            position: relative;
+            overflow: hidden;
+            cursor: default;
+            transition: border-color 0.4s ease, transform 0.45s cubic-bezier(0.16,1,0.3,1), box-shadow 0.4s ease;
+        }
+
+        .bento-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 25% 20%, rgba(181,101,47,0.05) 0%, transparent 65%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .bento-card:hover {
+            border-color: var(--maroon-border);
+            transform: translateY(-6px);
+            box-shadow: 0 24px 60px -20px rgba(32,42,51,0.35);
+        }
+
+        .bento-card:hover::before { opacity: 1; }
+
+        .bento-card.span-2 { grid-column: span 2; }
+
+        .bento-icon {
+            width: 52px; height: 52px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--maroon-dim);
+            border: 1px solid var(--maroon-border);
+            border-radius: 0.875rem;
+            font-size: 1.2rem;
+            color: var(--maroon);
+            margin-bottom: 2rem;
+            transition: background 0.4s, color 0.4s;
+        }
+
+        .bento-card:hover .bento-icon {
+            background: var(--maroon);
+            color: #fff;
+        }
+
+        .bento-tag {
+            float: right;
+            font-size: 0.58rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--maroon);
+            border: 1px solid var(--maroon-border);
+            padding: 0.22rem 0.625rem;
+            border-radius: 100px;
+        }
+
+        .bento-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--ink);
+            margin-bottom: 0.875rem;
+            clear: both;
+        }
+
+        .bento-card.span-2 .bento-title { font-size: 2.25rem; }
+
+        .bento-desc {
+            font-size: 0.9375rem;
+            line-height: 1.77;
+            color: var(--ink-3);
+            font-weight: 300;
+        }
+
+        .bento-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            margin-top: 1.75rem;
+            font-size: 0.8rem;
+            color: var(--maroon);
+            text-decoration: none;
+            letter-spacing: 0.04em;
+            transition: gap 0.3s;
+        }
+
+        .bento-link:hover { gap: 0.7rem; }
+
+        /* ============================================================
+           PROCESS
+        ============================================================ */
+        #proceso {
+            padding: 10rem 0;
+            background: var(--bg-2);
+        }
+
+        .process-header { text-align: center; margin-bottom: 5.5rem; }
+
+        .process-h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 3.5vw, 3.25rem);
+            font-weight: 600;
+            color: var(--ink);
+            margin-bottom: 1rem;
+        }
+
+        .process-sub {
+            font-size: 1.0625rem;
+            color: var(--ink-3);
+            font-weight: 300;
+        }
+
+        .process-track {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0;
+            position: relative;
+        }
+
+        .process-track::before {
+            content: '';
+            position: absolute;
+            top: 2.125rem;
+            left: 12%; right: 12%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--maroon-border) 20%, var(--maroon-border) 80%, transparent);
+        }
+
+        .process-step {
+            text-align: center;
+            padding: 0 1.25rem;
+        }
+
+        .proc-num {
+            width: 4.25rem; height: 4.25rem;
+            border: 1px solid var(--maroon-border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.625rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            color: var(--maroon);
+            letter-spacing: 0.04em;
+            position: relative;
+            z-index: 1;
+            background: var(--bg-2);
+            transition: background 0.4s, box-shadow 0.4s;
+        }
+
+        .process-step:hover .proc-num {
+            background: var(--maroon-dim);
+            box-shadow: 0 8px 20px rgba(32,42,51,0.22);
+        }
+
+        .proc-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--ink);
+            margin-bottom: 0.5rem;
+        }
+
+        .proc-desc {
+            font-size: 0.8125rem;
+            line-height: 1.65;
+            color: var(--ink-3);
+        }
+
+        /* ============================================================
+           CTA BANNER
+        ============================================================ */
+        #cta-strip {
+            padding: 7rem 0;
+            background: var(--maroon);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-bg-lines {
+            position: absolute;
+            inset: 0;
+            background-image:
+                repeating-linear-gradient(45deg, rgba(0,0,0,0.05) 0px, rgba(0,0,0,0.05) 1px, transparent 1px, transparent 28px),
+                repeating-linear-gradient(-45deg, rgba(0,0,0,0.05) 0px, rgba(0,0,0,0.05) 1px, transparent 1px, transparent 28px);
+        }
+
+        .cta-inner {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .cta-h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 4rem);
+            font-weight: 700;
+            color: #FFFFFF;
+            margin-bottom: 0.875rem;
+            line-height: 1.1;
+        }
+
+        .cta-p {
+            font-size: 1.0625rem;
+            color: rgba(255,255,255,0.82);
+            margin-bottom: 2.75rem;
+            font-weight: 300;
+        }
+
+        .cta-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-black {
+            padding: 0.9rem 2.25rem;
+            background: rgba(255,255,255,0.16);
+            color: #FFFFFF;
+            border: none;
+            border-radius: 100px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 0.28s var(--ease-out),
+                        transform 0.16s var(--ease-out),
+                        box-shadow 0.28s var(--ease-out);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .btn-black:hover {
+                background: rgba(255,255,255,0.26);
+                transform: translateY(-2px);
+                box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+            }
+        }
+
+        .btn-black:active { transform: scale(0.97); }
+
+        .btn-outline-blk {
+            padding: 0.9rem 2.25rem;
+            background: transparent;
+            color: rgba(255,255,255,0.9);
+            border: 1.5px solid rgba(255,255,255,0.4);
+            border-radius: 100px;
+            font-size: 0.875rem;
+            font-weight: 400;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 0.28s var(--ease-out),
+                        transform 0.16s var(--ease-out);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .btn-outline-blk:hover {
+                background: rgba(0,0,0,0.1);
+                transform: translateY(-2px);
+            }
+        }
+
+        .btn-outline-blk:active { transform: scale(0.97); }
+
+        /* ============================================================
+           CONTACT / CONTACTO
+        ============================================================ */
+        #contacto {
+            padding: 10rem 0;
+            background: var(--bg-2);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 5fr 7fr;
+            gap: 5.5rem;
+            align-items: start;
+        }
+
+        .contact-h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            font-weight: 600;
+            color: var(--ink);
+            margin-bottom: 1rem;
+        }
+
+        .contact-p {
+            font-size: 0.9375rem;
+            line-height: 1.77;
+            color: var(--ink-3);
+            font-weight: 300;
+            margin-bottom: 3rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.125rem;
+            margin-bottom: 2rem;
+        }
+
+        .ci-icon {
+            width: 46px; height: 46px;
+            flex-shrink: 0;
+            background: var(--bg-3);
+            border: 1px solid var(--border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--maroon);
+            font-size: 0.875rem;
+        }
+
+        .ci-lbl {
+            font-size: 0.62rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--ink-3);
+            margin-bottom: 0.3rem;
+        }
+
+        .ci-val {
+            font-size: 1.125rem;
+            font-weight: 300;
+            color: var(--ink);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .ci-val:hover { color: var(--maroon); }
+
+        /* Form card */
+        .form-card {
+            background: var(--bg-3);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 3rem;
+        }
+
+        .f-group { margin-bottom: 1.5rem; }
+
+        .f-label {
+            display: block;
+            font-size: 0.62rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--ink-3);
+            margin-bottom: 0.625rem;
+        }
+
+        .f-input {
+            width: 100%;
+            background: var(--bg-2);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            padding: 0.875rem 1.125rem;
+            font-size: 0.9375rem;
+            color: var(--ink);
+            font-family: 'DM Sans', sans-serif;
+            outline: none;
+            transition: border-color 0.3s, box-shadow 0.3s;
+            appearance: none;
+            -webkit-appearance: none;
+        }
+
+        .f-input:focus {
+            border-color: var(--maroon-border);
+            box-shadow: 0 0 0 3px rgba(181,101,47,0.12);
+        }
+
+        .f-input::placeholder { color: var(--silver-light); }
+
+        select.f-input {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236B7680' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1.125rem center;
+            padding-right: 2.75rem;
+            cursor: pointer;
+        }
+
+        select.f-input option {
+            background: var(--bg-3);
+        }
+
+        textarea.f-input { resize: none; }
+
+        .f-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+        .btn-submit {
+            width: 100%;
+            padding: 1.0625rem;
+            background: var(--maroon);
+            color: #FFFFFF;
+            border: none;
+            border-radius: 0.875rem;
+            font-size: 0.9375rem;
+            font-weight: 500;
+            font-family: 'DM Sans', sans-serif;
+            cursor: pointer;
+            transition: background 0.28s var(--ease-out),
+                        transform 0.16s var(--ease-out),
+                        box-shadow 0.28s var(--ease-out);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.625rem;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .btn-submit:hover {
+                background: var(--maroon-hover);
+                box-shadow: 0 8px 28px rgba(32,42,51,0.3);
+            }
+        }
+
+        .btn-submit:active { transform: scale(0.98); }
+
+        .f-privacy {
+            text-align: center;
+            font-size: 0.75rem;
+            color: var(--ink-3);
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+        }
+
+        /* ============================================================
+           FOOTER
+        ============================================================ */
+        footer {
+            background: var(--bg);
+            border-top: 1px solid var(--border);
+            padding: 3.5rem 0;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.875rem;
+            text-decoration: none;
+        }
+
+        .footer-brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            color: var(--ink);
+            font-weight: 500;
+        }
+
+        .footer-brand-sub {
+            font-size: 0.58rem;
+            letter-spacing: 0.18em;
+            color: var(--ink-3);
+            text-transform: uppercase;
+        }
+
+        .footer-copy {
+            font-size: 0.8125rem;
+            color: var(--ink-3);
+        }
+
+        .footer-socials { display: flex; gap: 0.75rem; }
+
+        .fsoc {
+            width: 38px; height: 38px;
+            border-radius: 50%;
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--ink-3);
+            text-decoration: none;
+            font-size: 0.875rem;
+            transition: border-color 0.25s var(--ease-out),
+                        color 0.25s var(--ease-out),
+                        transform 0.16s var(--ease-out);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .fsoc:hover { border-color: var(--maroon-border); color: var(--maroon); }
+        }
+
+        .fsoc:active { transform: scale(0.92); }
+
+        /* ============================================================
+           WHATSAPP FLOAT
+        ============================================================ */
+        .wa-float {
+            position: fixed;
+            bottom: 2.25rem;
+            right: 2.25rem;
+            width: 56px; height: 56px;
+            background: #25d366;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 24px rgba(37,211,102,0.38);
+            z-index: 800;
+            text-decoration: none;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            animation: waFloat 3.5s ease-in-out infinite;
+        }
+
+        .wa-float:hover {
+            transform: scale(1.1) !important;
+            box-shadow: 0 6px 32px rgba(37,211,102,0.58);
+            animation-play-state: paused;
+        }
+
+        @keyframes waFloat {
+            0%, 100% { transform: translateY(0); }
+            50%       { transform: translateY(-9px); }
+        }
+
+        /* ============================================================
+           REVEAL UTILITIES — gated behind .js-ready (progressive enhancement)
+        ============================================================ */
+        .js-ready .rv  { opacity: 0; transform: translateY(38px); }
+        .js-ready .rv-s{ opacity: 0; transform: translateY(28px); }
+
+        /* ============================================================
+           HERO TYPEWRITER WORD
+        ============================================================ */
+        .text-shine { color: var(--maroon); }
+
+        .hero-cycle-word {
+            color: var(--maroon);
+            font-style: italic;
+        }
+
+        .hero-cursor {
+            display: inline-block;
+            color: var(--maroon);
+            font-weight: 200;
+            font-style: normal;
+            margin-left: 2px;
+            line-height: 1;
+            animation: cursorBlink 0.8s steps(1) infinite;
+            opacity: 0;
+        }
+
+        .hero-cursor.active { opacity: 1; }
+
+        @keyframes cursorBlink {
+            0%, 48% { opacity: 1; }
+            49%, 100% { opacity: 0; }
+        }
+
+        /* ============================================================
+           RESPONSIVE
+        ============================================================ */
+        @media (max-width: 1100px) {
+            .about-grid  { gap: 4.5rem; }
+            .bento       { grid-template-columns: repeat(2, 1fr); }
+            .bento-card.span-2 { grid-column: span 2; }
+            .process-track { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+            .process-track::before { display: none; }
+        }
+
+        @media (max-width: 900px) {
+            .stats-grid  { grid-template-columns: repeat(2, 1fr); }
+            .about-grid  { grid-template-columns: 1fr; gap: 4rem; }
+            .sec-header  { flex-direction: column; align-items: flex-start; }
+            .contact-grid { grid-template-columns: 1fr; gap: 4rem; }
+        }
+
+        @media (max-width: 768px) {
+            .wrap        { padding: 0 1.5rem; }
+            .nav-inner   { padding: 0 1.5rem; }
+            nav.nav-links { display: none; }
+            #nav-toggle  { display: flex; }
+            #nosotros, #especialidades, #proceso, #contacto { padding: 6rem 0; }
+            #stats       { padding: 3rem 0; }
+            .bento       { grid-template-columns: 1fr; }
+            .bento-card.span-2 { grid-column: span 1; }
+            .process-track { grid-template-columns: repeat(2, 1fr); }
+            .f-row-2     { grid-template-columns: 1fr; }
+            .footer-inner { flex-direction: column; text-align: center; }
+            .cta-actions { flex-direction: column; align-items: center; }
+        }
+
+        @media (max-width: 500px) {
+            .process-track { grid-template-columns: 1fr; }
+            .hero-ctas     { flex-direction: column; align-items: center; width: 100%; }
+            .btn-gold, .btn-ghost { width: 100%; justify-content: center; }
+            .about-stats-row { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (hover: none) {
+            .c-dot, .c-ring { display: none; }
+        }
+
+        /* ============================================================
+           REDUCED MOTION — accessibility
+        ============================================================ */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            .js-ready .rv,
+            .js-ready .rv-s      { opacity: 1 !important; transform: none !important; }
+            .grain               { animation: none !important; }
+            .ticker-track        { animation: none !important; }
+            .wa-float            { animation: none !important; }
+            .hero-scroll-line    { animation: none !important; }
+            .badge-dot           { animation: none !important; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ================================================================
+     GRAIN OVERLAY
+================================================================ -->
+<div id="grain" aria-hidden="true"></div>
+
+<!-- ================================================================
+     LOADER
+================================================================ -->
+<div id="loader" role="status" aria-label="Cargando...">
+    <div class="loader-panel loader-panel-top"></div>
+    <div class="loader-panel loader-panel-bottom"></div>
+
+    <div id="loader-content">
+        <div id="loader-line-v"></div>
+        <div id="loader-logo" aria-hidden="true"><i class="fa-solid fa-grip-lines-vertical"></i></div>
+        <div id="loader-firm">Herrería y Automatizaciones</div>
+        <div id="loader-bar-wrap">
+            <div id="loader-bar-fill"></div>
+        </div>
+    </div>
+</div>
+
+<!-- ================================================================
+     CUSTOM CURSOR
+================================================================ -->
+<div class="c-dot" id="cDot" aria-hidden="true"></div>
+<div class="c-ring" id="cRing" aria-hidden="true"></div>
+
+<!-- ================================================================
+     SCROLL PROGRESS
+================================================================ -->
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<!-- ================================================================
+     NAVBAR
+================================================================ -->
+<header id="navbar">
+    <div class="nav-inner">
+
+        <a href="#inicio" class="nav-brand">
+            <span class="brand-badge" aria-hidden="true"><i class="fa-solid fa-grip-lines-vertical"></i></span>
+            <div class="nav-brand-text">
+                <span class="nav-brand-name">J G</span>
+                <span class="nav-brand-sub">Herrería y Automatizaciones</span>
+            </div>
+        </a>
+
+        <nav class="nav-links" aria-label="Navegación principal">
+            <a href="#nosotros">Nosotros</a>
+            <a href="#especialidades">Servicios</a>
+            <a href="#proceso">Proceso</a>
+            <a href="#contacto" class="nav-btn">Cotizar Ahora</a>
+        </nav>
+
+        <button id="nav-toggle" aria-label="Menú móvil" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ================================================================
+     MOBILE MENU
+================================================================ -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <a href="#nosotros" class="mob-link">Nosotros</a>
+    <a href="#especialidades" class="mob-link">Servicios</a>
+    <a href="#proceso" class="mob-link">Proceso</a>
+    <a href="#contacto" class="mob-link" style="color:var(--maroon)">Cotizar Ahora</a>
+</div>
+
+<!-- ================================================================
+     HERO
+================================================================ -->
+<section id="inicio" aria-label="Inicio">
+    <div class="hero-bg-photo" aria-hidden="true"></div>
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-vignette" aria-hidden="true"></div>
+
+    <div class="hero-content">
+        <div class="hero-badge" aria-hidden="true">
+            <span class="badge-dot"></span>
+            Herrería &amp; Automatización · Servicio en Todo Nuevo León
+        </div>
+
+        <h1 class="hero-h1">
+            <span class="hero-line">
+                <span class="hero-line-inner">Portones y Estructuras</span>
+            </span>
+            <span class="hero-line">
+                <span class="hero-line-inner">con <span id="hero-word" class="hero-cycle-word" aria-live="polite"></span><span class="hero-cursor" aria-hidden="true">|</span></span>
+            </span>
+        </h1>
+
+        <p class="hero-p">
+            Diseñamos, fabricamos e instalamos <strong>portones automatizados</strong>, protectores, puertas principales y estructuras metálicas a la medida. Herrería de precisión y automatización confiable para tu hogar o negocio.
+        </p>
+
+        <div class="hero-ctas">
+            <a href="#contacto" class="btn-gold">
+                Solicitar Cotización
+                <i class="fa-solid fa-clipboard-list" style="font-size:.85rem"></i>
+            </a>
+            <a href="#especialidades" class="btn-ghost">
+                Ver Servicios
+                <i class="fa-solid fa-arrow-down" style="font-size:.8rem"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+        <span class="hero-scroll-label">Descubrir</span>
+        <div class="hero-scroll-line"></div>
+    </div>
+</section>
+
+<!-- ================================================================
+     TICKER
+================================================================ -->
+<div id="ticker" aria-hidden="true">
+    <div class="ticker-track">
+        <!-- First set -->
+        <span class="ticker-item"><span class="ticker-sep"></span>Portones Automatizados</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Estructuras Metálicas</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Protectores para Ventanas</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Puertas Principales</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Barandales y Escaleras</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Cotización Sin Costo</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Garantía en Instalación</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Servicio en Todo Nuevo León</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>J G Herrería y Automatizaciones</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="ticker-item"><span class="ticker-sep"></span>Portones Automatizados</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Estructuras Metálicas</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Protectores para Ventanas</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Puertas Principales</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Barandales y Escaleras</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Cotización Sin Costo</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Garantía en Instalación</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>Servicio en Todo Nuevo León</span>
+        <span class="ticker-item"><span class="ticker-sep"></span>J G Herrería y Automatizaciones</span>
+    </div>
+</div>
+
+<!-- ================================================================
+     STATS
+================================================================ -->
+<section id="stats" aria-label="Estadísticas">
+    <div class="wrap">
+        <div class="stats-grid" data-stagger-group>
+            <div class="stat-cell rv-s" data-stagger-item>
+                <span class="stat-num" data-count="100" data-suffix="%">0%</span>
+                <span class="stat-lbl">Garantía en Instalación</span>
+            </div>
+            <div class="stat-cell rv-s" data-stagger-item>
+                <span class="stat-num" data-count="24">0</span>
+                <span class="stat-lbl">Horas de Respuesta a tu Cotización</span>
+            </div>
+            <div class="stat-cell rv-s" data-stagger-item>
+                <span class="stat-num">100<span class="g">%</span></span>
+                <span class="stat-lbl">Trabajo Hecho a la Medida</span>
+            </div>
+            <div class="stat-cell rv-s" data-stagger-item>
+                <span class="stat-num">N<span class="g">L</span></span>
+                <span class="stat-lbl">Cobertura en Todo el Estado</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================================
+     NOSOTROS / ABOUT
+================================================================ -->
+<section id="nosotros" aria-label="Nosotros">
+    <div class="wrap">
+        <div class="about-grid">
+
+            <!-- Visual -->
+            <div class="about-visual rv">
+                <div class="about-card">
+                    <span class="about-logo" aria-hidden="true"><i class="fa-solid fa-grip-lines-vertical"></i></span>
+
+                    <h2 class="about-name">J G Herrería y Automatizaciones</h2>
+                    <p class="about-role">Herrería &amp; Automatización · Nuevo León</p>
+
+                    <div class="about-divider"></div>
+
+                    <span class="ced-badge">
+                        <i class="fa-solid fa-map-location-dot" style="color:var(--maroon);font-size:.8rem"></i>
+                        Cobertura <strong>Todo Nuevo León</strong>
+                    </span>
+                </div>
+                <div class="about-ring about-ring-1" aria-hidden="true"></div>
+                <div class="about-ring about-ring-2" aria-hidden="true"></div>
+            </div>
+
+            <!-- Content -->
+            <div class="about-content rv">
+                <span class="sec-tag">Quiénes Somos</span>
+                <h2 class="about-h2">
+                    Herrería de Precisión<br>y <em>Automatización de Confianza</em>
+                </h2>
+                <p class="about-p">
+                    En <strong>J G Herrería y Automatizaciones</strong> transformamos ideas en estructuras metálicas sólidas y funcionales. Cada portón, protector o puerta que fabricamos combina diseño, resistencia y acabados de primer nivel.
+                </p>
+                <p class="about-p">
+                    Nos especializamos en <span class="g">Portones Automatizados</span>, y ofrecemos además soluciones integrales en <strong>estructuras metálicas, protectores y puertas principales</strong> para hogares y negocios en todo Nuevo León.
+                </p>
+
+                <div class="about-stats-row" data-stagger-group>
+                    <div data-stagger-item>
+                        <div class="about-stat-val">100%</div>
+                        <div class="about-stat-lbl">Diseño a la Medida</div>
+                    </div>
+                    <div data-stagger-item>
+                        <div class="about-stat-val">NL</div>
+                        <div class="about-stat-lbl">Cobertura Estatal</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================================
+     ESPECIALIDADES / SERVICES
+================================================================ -->
+<section id="especialidades" aria-label="Especialidades">
+    <div class="wrap">
+        <div class="sec-header rv">
+            <div>
+                <span class="sec-tag">Lo Que Hacemos</span>
+                <h2 class="sec-h2">Nuestros Servicios</h2>
+            </div>
+            <p class="sec-h2-sub">
+                Fabricación e instalación de herrería y automatización, con materiales de calidad y acabados profesionales.
+            </p>
+        </div>
+
+        <div class="bento" data-stagger-group>
+
+            <!-- Featured: Portones Automatizados -->
+            <div class="bento-card span-2" data-stagger-item>
+                <span class="bento-tag">Servicio Estrella</span>
+                <div class="bento-icon">
+                    <i class="fa-solid fa-gears"></i>
+                </div>
+                <h3 class="bento-title">Portones Automatizados</h3>
+                <p class="bento-desc">
+                    Motorización de portones abatibles, corredizos e industriales con control remoto, sensores de seguridad y respaldo de batería. Máxima comodidad y protección para tu entrada, funcionando todos los días del año.
+                </p>
+                <a href="#contacto" class="bento-link">
+                    Solicitar Cotización <i class="fa-solid fa-arrow-right" style="font-size:.75rem"></i>
+                </a>
+            </div>
+
+            <!-- Estructuras Metálicas -->
+            <div class="bento-card" data-stagger-item>
+                <div class="bento-icon">
+                    <i class="fa-solid fa-compass-drafting"></i>
+                </div>
+                <h3 class="bento-title">Estructuras Metálicas</h3>
+                <p class="bento-desc">
+                    Escaleras, barandales, techos, cancelas y estructuras de acero a la medida, con soldadura de precisión y acabados anticorrosivos para exteriores.
+                </p>
+            </div>
+
+            <!-- Protectores -->
+            <div class="bento-card" data-stagger-item>
+                <div class="bento-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3 class="bento-title">Protectores</h3>
+                <p class="bento-desc">
+                    Protectores para ventanas y puertas con diseños personalizados que refuerzan la seguridad de tu hogar sin sacrificar estilo ni ventilación.
+                </p>
+            </div>
+
+            <!-- Puertas Principales -->
+            <div class="bento-card" data-stagger-item>
+                <div class="bento-icon">
+                    <i class="fa-solid fa-door-open"></i>
+                </div>
+                <h3 class="bento-title">Puertas Principales</h3>
+                <p class="bento-desc">
+                    Puertas principales en herrería, combinadas con madera, diseñadas para ser la primera impresión de tu fachada: elegantes, seguras y resistentes.
+                </p>
+            </div>
+
+            <!-- Mantenimiento y Reparación -->
+            <div class="bento-card" data-stagger-item>
+                <div class="bento-icon">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+                <h3 class="bento-title">Mantenimiento y Reparación</h3>
+                <p class="bento-desc">
+                    Servicio de mantenimiento, ajuste y reparación de motores, rieles y mecanismos para que tu portón automatizado siempre funcione sin fallas.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================================
+     PROCESO
+================================================================ -->
+<section id="proceso" aria-label="Proceso">
+    <div class="wrap">
+        <div class="process-header rv">
+            <span class="sec-tag">Cómo Trabajamos</span>
+            <h2 class="process-h2">Nuestro Proceso</h2>
+            <p class="process-sub">Del primer contacto a la instalación final, con transparencia en cada paso.</p>
+        </div>
+
+        <div class="process-track" data-stagger-group>
+            <div class="process-step" data-stagger-item>
+                <div class="proc-num">01</div>
+                <h3 class="proc-title">Contacto</h3>
+                <p class="proc-desc">Nos cuentas qué necesitas: portón, protector, estructura o puerta.</p>
+            </div>
+            <div class="process-step" data-stagger-item>
+                <div class="proc-num">02</div>
+                <h3 class="proc-title">Visita y Medición</h3>
+                <p class="proc-desc">Visitamos tu domicilio o negocio para tomar medidas exactas.</p>
+            </div>
+            <div class="process-step" data-stagger-item>
+                <div class="proc-num">03</div>
+                <h3 class="proc-title">Cotización</h3>
+                <p class="proc-desc">Te entregamos una cotización clara, con materiales, tiempos y garantía.</p>
+            </div>
+            <div class="process-step" data-stagger-item>
+                <div class="proc-num">04</div>
+                <h3 class="proc-title">Fabricación e Instalación</h3>
+                <p class="proc-desc">Fabricamos en taller e instalamos con mano de obra especializada.</p>
+            </div>
+            <div class="process-step" data-stagger-item>
+                <div class="proc-num">05</div>
+                <h3 class="proc-title">Entrega y Garantía</h3>
+                <p class="proc-desc">Entregamos el trabajo terminado con garantía y seguimiento.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================================
+     CTA BANNER
+================================================================ -->
+<section id="cta-strip" aria-label="Llamada a la acción">
+    <div class="cta-bg-lines" aria-hidden="true"></div>
+    <div class="wrap">
+        <div class="cta-inner rv">
+            <h2 class="cta-h2">¿Listo para Asegurar tu Propiedad?</h2>
+            <p class="cta-p">Cotización sin costo. Atención rápida en todo Nuevo León.</p>
+            <div class="cta-actions">
+                <a href="https://wa.me/528127304404" target="_blank" rel="noopener" class="btn-black">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp Ahora
+                </a>
+                <a href="tel:+528127304404" class="btn-outline-blk">
+                    <i class="fa-solid fa-phone"></i> 812 730 4404
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================================
+     CONTACTO
+================================================================ -->
+<section id="contacto" aria-label="Contacto">
+    <div class="wrap">
+        <div class="contact-grid">
+
+            <!-- Info -->
+            <div class="rv">
+                <span class="sec-tag">Contacto</span>
+                <h2 class="contact-h2">Solicita tu<br>Cotización.</h2>
+                <p class="contact-p">
+                    Cuéntanos sobre tu proyecto y te contactaremos a la brevedad con una propuesta clara y sin compromiso.
+                </p>
+
+                <div class="contact-item">
+                    <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div>
+                        <p class="ci-lbl">Teléfono</p>
+                        <a href="tel:+528127304404" class="ci-val">812 730 4404</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="ci-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div>
+                        <p class="ci-lbl">WhatsApp</p>
+                        <a href="https://wa.me/528127304404" target="_blank" rel="noopener" class="ci-val">812 730 4404</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="ci-icon"><i class="fa-brands fa-facebook-f"></i></div>
+                    <div>
+                        <p class="ci-lbl">Facebook</p>
+                        <!-- TODO: reemplazar "#" con la URL real de la página de Facebook -->
+                        <a href="#" class="ci-val">J G herrería y Automatizaciones</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div>
+                        <p class="ci-lbl">Zona de Cobertura</p>
+                        <span class="ci-val">Todo Nuevo León</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Form -->
+            <div class="rv" style="transition-delay:0.15s">
+                <div class="form-card">
+                    <form id="contact-form" novalidate>
+                        <div class="f-row-2">
+                            <div class="f-group">
+                                <label for="field-name" class="f-label">Nombre Completo</label>
+                                <input type="text" id="field-name" name="name" required
+                                    placeholder="Ej. Nombre Apellido"
+                                    class="f-input" autocomplete="name">
+                            </div>
+                            <div class="f-group">
+                                <label for="field-asunto" class="f-label">Tipo de Proyecto</label>
+                                <select id="field-asunto" name="asunto" class="f-input">
+                                    <option value="Portón Automatizado">Portón Automatizado</option>
+                                    <option value="Estructura Metálica">Estructura Metálica</option>
+                                    <option value="Protector">Protector</option>
+                                    <option value="Puerta Principal">Puerta Principal</option>
+                                    <option value="Mantenimiento / Reparación">Mantenimiento / Reparación</option>
+                                    <option value="Otro Proyecto">Otro Proyecto</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="f-group">
+                            <label for="field-message" class="f-label">Cuéntanos sobre tu proyecto</label>
+                            <textarea id="field-message" name="message" rows="5" required
+                                placeholder="Describe medidas, ubicación y tipo de portón, protector o estructura que necesitas..."
+                                class="f-input"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <i class="fa-brands fa-whatsapp" style="font-size:1.2rem"></i>
+                            Enviar Cotización por WhatsApp
+                        </button>
+
+                        <p class="f-privacy">
+                            <i class="fa-solid fa-lock" style="color:var(--ink-3);font-size:.7rem"></i>
+                            Tus datos están seguros. Te contactamos a la brevedad.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================================
+     FOOTER
+================================================================ -->
+<footer>
+    <div class="wrap">
+        <div class="footer-inner">
+            <a href="#inicio" class="footer-brand">
+                <span class="brand-badge brand-badge--sm" aria-hidden="true"><i class="fa-solid fa-grip-lines-vertical"></i></span>
+                <div>
+                    <div class="footer-brand-name">J G</div>
+                    <div class="footer-brand-sub">Herrería y Automatizaciones</div>
+                </div>
+            </a>
+
+            <p class="footer-copy">
+                &copy; <span id="yr"></span> J G Herrería y Automatizaciones. Todos los derechos reservados.
+            </p>
+
+            <div class="footer-socials">
+                <!-- TODO: reemplazar "#" con la URL real de la página de Facebook -->
+                <a href="#" class="fsoc" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://wa.me/528127304404" target="_blank" rel="noopener" class="fsoc" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/528127304404" target="_blank" rel="noopener"
+   class="wa-float" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- ================================================================
+     SCRIPTS
+================================================================ -->
+<!-- GSAP + ScrollTrigger -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<!-- Lenis smooth scroll -->
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+
+<!-- Safety: add .js-ready immediately so CSS hides elements for animation.
+     If the module script below never fires (CDN failure, etc.),
+     a 7-second timeout removes the loader and restores visibility. -->
+<script>
+(function() {
+    document.documentElement.classList.add('js-ready');
+    window.__loaderTimer = setTimeout(function() {
+        var l = document.getElementById('loader');
+        if (l) l.style.display = 'none';
+        document.documentElement.classList.remove('js-ready');
+    }, 7000);
+})();
+</script>
+
+<!-- Motion + main logic (ES module) -->
+<script type="module">
+import { animate, inView, scroll, stagger } from "https://cdn.jsdelivr.net/npm/motion@12/+esm";
+
+/* ----------------------------------------------------------------
+   GLOBALS — defensive: guard against CDN failures
+---------------------------------------------------------------- */
+const gsap = window.gsap;
+const ScrollTrigger = window.ScrollTrigger;
+const LenisClass = window.Lenis;
+
+if (!gsap) {
+    console.warn('GSAP not loaded — removing loader, skipping animations');
+    document.getElementById('loader').style.display = 'none';
+    document.documentElement.classList.remove('js-ready');
+    clearTimeout(window.__loaderTimer);
+    throw new Error('GSAP unavailable');
+}
+
+gsap.registerPlugin(ScrollTrigger);
+
+/* ----------------------------------------------------------------
+   1. LENIS — smooth scroll (optional, falls back to native)
+---------------------------------------------------------------- */
+let lenis = null;
+try {
+    lenis = new LenisClass({
+        duration: 1.3,
+        easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        smoothTouch: false,
+    });
+    function raf(time) { lenis.raf(time); ScrollTrigger.update(); requestAnimationFrame(raf); }
+    requestAnimationFrame(raf);
+    lenis.on('scroll', ScrollTrigger.update);
+} catch(e) {
+    console.warn('Lenis unavailable, using native scroll:', e.message);
+    gsap.ticker.add(() => ScrollTrigger && ScrollTrigger.update());
+}
+
+/* ----------------------------------------------------------------
+   2. CUSTOM CURSOR
+---------------------------------------------------------------- */
+const cDot  = document.getElementById('cDot');
+const cRing = document.getElementById('cRing');
+
+let mx = -200, my = -200;
+let rx = -200, ry = -200;
+
+document.addEventListener('mousemove', e => {
+    mx = e.clientX;
+    my = e.clientY;
+    cDot.style.transform = `translate(${mx - 3}px, ${my - 3}px)`;
+});
+
+const links = document.querySelectorAll('a, button');
+links.forEach(el => {
+    el.addEventListener('mouseenter', () => cRing.classList.add('is-hover'));
+    el.addEventListener('mouseleave', () => cRing.classList.remove('is-hover'));
+});
+
+(function ringLoop() {
+    rx += (mx - rx) * 0.13;
+    ry += (my - ry) * 0.13;
+    cRing.style.transform = `translate(${rx - 19}px, ${ry - 19}px)`;
+    requestAnimationFrame(ringLoop);
+})();
+
+/* ----------------------------------------------------------------
+   3. SCROLL PROGRESS — Motion
+---------------------------------------------------------------- */
+scroll(
+    animate('#scroll-progress', { scaleX: [0, 1] }, { ease: 'linear' }),
+    { target: document.body, offset: ['start start', 'end end'] }
+);
+
+/* ----------------------------------------------------------------
+   4. LOADER — GSAP timeline
+---------------------------------------------------------------- */
+const loaderTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+
+loaderTl
+    .to('#loader-line-v', {
+        height: 88,
+        duration: 0.55,
+        ease: 'power2.out',
+    })
+    .to('#loader-logo', {
+        opacity: 1,
+        scale: 1,
+        filter: 'blur(0px)',
+        duration: 1.0,
+    }, '-=0.1')
+    .to('#loader-firm', {
+        opacity: 1,
+        y: 0,
+        duration: 0.6,
+    }, '-=0.35')
+    .to('#loader-bar-wrap', {
+        opacity: 1,
+        duration: 0.3,
+    }, '-=0.2')
+    .to('#loader-bar-fill', {
+        scaleX: 1,
+        duration: 1.15,
+        ease: 'power1.inOut',
+        transformOrigin: 'left center',
+    })
+    .to('#loader-content', {
+        opacity: 0,
+        duration: 0.4,
+        ease: 'power2.in',
+    }, '+=0.25')
+    .to('.loader-panel-top', {
+        yPercent: -100,
+        duration: 0.95,
+        ease: 'power4.inOut',
+    }, '-=0.15')
+    .to('.loader-panel-bottom', {
+        yPercent: 100,
+        duration: 0.95,
+        ease: 'power4.inOut',
+    }, '<')
+    .call(() => {
+        clearTimeout(window.__loaderTimer);   // cancel safety fallback
+        document.getElementById('loader').style.display = 'none';
+        startHero();
+    });
+
+/* ----------------------------------------------------------------
+   5. HERO ENTRY — after loader
+---------------------------------------------------------------- */
+function startHero() {
+    gsap.set('.hero-line-inner', { yPercent: 100, opacity: 0 });
+    gsap.set(['.hero-badge', '.hero-p', '.hero-ctas', '.hero-scroll'], { opacity: 0, y: 18 });
+
+    const tl = gsap.timeline({ defaults: { ease: 'power4.out' } });
+
+    tl
+        .to('.hero-badge', { opacity: 1, y: 0, duration: 0.65 })
+        .to('.hero-line-inner', {
+            yPercent: 0,
+            opacity: 1,
+            stagger: 0.12,
+            duration: 1.1,
+        }, '-=0.35')
+        .to('.hero-p', {
+            opacity: 1,
+            y: 0,
+            duration: 0.8,
+        }, '-=0.55')
+        .to('.hero-ctas', {
+            opacity: 1,
+            y: 0,
+            duration: 0.7,
+        }, '-=0.45')
+        .to('.hero-scroll', {
+            opacity: 1,
+            y: 0,
+            duration: 0.5,
+        }, '-=0.3')
+        .call(() => startTypewriter());
+}
+
+/* ----------------------------------------------------------------
+   6. HERO CANVAS — layered particle constellation
+---------------------------------------------------------------- */
+const canvas = document.getElementById('hero-canvas');
+const ctx    = canvas.getContext('2d');
+let cw, ch;
+let cmx = -999, cmy = -999;
+let tick = 0;
+
+// Unified particle pool with 3 visual classes: node / mid / dust
+let pts = [];
+
+function makeParticle() {
+    const W = cw || window.innerWidth;
+    const H = ch || window.innerHeight;
+
+    const roll = Math.random();
+    const cls  = roll < 0.12 ? 'node' : roll < 0.40 ? 'mid' : 'dust';
+
+    // 30% steel-gray, rest copper (marca J G)
+    const isSilver = Math.random() < 0.30;
+
+    const cfg = {
+        node: { rMin: 2.8, rMax: 5.0, aMin: 0.30, aMax: 0.55, spd: 0.32 },
+        mid:  { rMin: 1.2, rMax: 2.8, aMin: 0.20, aMax: 0.40, spd: 0.22 },
+        dust: { rMin: 0.5, rMax: 1.6, aMin: 0.14, aMax: 0.32, spd: 0.14 },
+    }[cls];
+
+    return {
+        x:      Math.random() * W,
+        y:      Math.random() * H,
+        vx:     (Math.random() - 0.5) * cfg.spd,
+        vy:     (Math.random() - 0.5) * cfg.spd * 0.75,
+        r:      cfg.rMin + Math.random() * (cfg.rMax - cfg.rMin),
+        a:      cfg.aMin + Math.random() * (cfg.aMax - cfg.aMin),
+        cls,
+        silver: isSilver,
+        phase:  Math.random() * Math.PI * 2,
+        spd:    Math.random() * 0.007 + 0.003,
+    };
+}
+
+function initCanvas() {
+    cw = canvas.width  = window.innerWidth;
+    ch = canvas.height = window.innerHeight;
+    const total = Math.min(220, Math.max(100, Math.floor((cw * ch) / 5800)));
+    pts = Array.from({ length: total }, makeParticle);
+}
+
+function drawCanvas() {
+    tick++;
+    ctx.clearRect(0, 0, cw, ch);
+
+    for (let i = 0; i < pts.length; i++) {
+        const p = pts[i];
+
+        if (p.cls !== 'dust') {
+            const dx = p.x - cmx, dy = p.y - cmy;
+            const d2 = dx * dx + dy * dy;
+            if (d2 < 22500 && d2 > 0) {
+                const f = (1 - d2 / 22500) * 0.06;
+                p.vx += dx * f;
+                p.vy += dy * f;
+            }
+        }
+
+        const drift = p.cls === 'dust' ? 0.10 : p.cls === 'mid' ? 0.20 : 0.28;
+        p.x += p.vx + Math.sin(p.phase + tick * p.spd) * drift;
+        p.y += p.vy + Math.cos(p.phase + tick * p.spd * 0.7) * drift * 0.65;
+        p.vx *= 0.975;
+        p.vy *= 0.975;
+
+        if (p.x < -8) p.x = cw + 8; else if (p.x > cw + 8) p.x = -8;
+        if (p.y < -8) p.y = ch + 8; else if (p.y > ch + 8) p.y = -8;
+
+        const twinkle = 1 + Math.sin(tick * 0.025 + p.phase) * (p.cls === 'dust' ? 0.28 : 0.14);
+        const alpha   = Math.min(1, p.a * twinkle);
+
+        const pulse  = p.cls === 'node' ? 1 + Math.sin(tick * 0.022 + p.phase) * 0.22 : 1;
+        const drawR  = p.r * pulse;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, drawR, 0, Math.PI * 2);
+        ctx.fillStyle = p.silver
+            ? `rgba(77,91,104,${alpha})`
+            : `rgba(181,101,47,${alpha})`;
+        ctx.fill();
+
+        if (p.cls === 'dust') continue;
+
+        const maxDist = p.cls === 'node' ? 200 : 145;
+        const maxD2   = maxDist * maxDist;
+
+        for (let j = i + 1; j < pts.length; j++) {
+            const q = pts[j];
+            if (q.cls === 'dust') continue;
+
+            const ex = p.x - q.x, ey = p.y - q.y;
+            const ed = ex * ex + ey * ey;
+            if (ed >= maxD2) continue;
+
+            const t = 1 - ed / maxD2;
+            const useSilver = p.silver || q.silver;
+            ctx.beginPath();
+            ctx.strokeStyle = useSilver
+                ? `rgba(77,91,104,${0.28 * t})`
+                : `rgba(181,101,47,${0.30 * t})`;
+            ctx.lineWidth = (p.cls === 'node' && q.cls === 'node') ? 1.0 * t : 0.6 * t;
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(q.x, q.y);
+            ctx.stroke();
+        }
+    }
+
+    requestAnimationFrame(drawCanvas);
+}
+
+document.addEventListener('mousemove', e => { cmx = e.clientX; cmy = e.clientY; });
+
+initCanvas();
+drawCanvas();
+window.addEventListener('resize', initCanvas);
+
+/* ----------------------------------------------------------------
+   6b. HERO TYPEWRITER — cycling word in H1
+---------------------------------------------------------------- */
+const heroWordEl  = document.getElementById('hero-word');
+const heroCursor  = document.querySelector('.hero-cursor');
+const cycleWords  = ['Seguridad', 'Precisión', 'Estilo', 'Garantía', 'Confianza'];
+let   cwIdx = 0, cwChar = 0, cwDel = false;
+
+function runTypewriter() {
+    const word = cycleWords[cwIdx];
+
+    if (!cwDel) {
+        cwChar++;
+        heroWordEl.textContent = word.slice(0, cwChar);
+        if (cwChar === word.length) {
+            cwDel = true;
+            setTimeout(runTypewriter, 2400);
+            return;
+        }
+        setTimeout(runTypewriter, 90 + Math.random() * 30);
+    } else {
+        cwChar--;
+        heroWordEl.textContent = word.slice(0, cwChar);
+        if (cwChar === 0) {
+            cwDel  = false;
+            cwIdx  = (cwIdx + 1) % cycleWords.length;
+            setTimeout(runTypewriter, 380);
+            return;
+        }
+        setTimeout(runTypewriter, 48 + Math.random() * 20);
+    }
+}
+
+function startTypewriter() {
+    if (!heroWordEl) return;
+    heroCursor.classList.add('active');
+    heroWordEl.textContent = '';
+    cwIdx = 0; cwChar = 0; cwDel = false;
+    setTimeout(runTypewriter, 350);
+}
+
+/* ----------------------------------------------------------------
+   7. NAVBAR on scroll — GSAP ScrollTrigger
+---------------------------------------------------------------- */
+const navbar = document.getElementById('navbar');
+ScrollTrigger.create({
+    start: 'top -80',
+    onEnter:      () => navbar.classList.add('scrolled'),
+    onLeaveBack:  () => navbar.classList.remove('scrolled'),
+});
+
+/* ----------------------------------------------------------------
+   8. MOBILE MENU
+---------------------------------------------------------------- */
+const navToggle   = document.getElementById('nav-toggle');
+const mobileMenu  = document.getElementById('mobile-menu');
+const mobLinks    = document.querySelectorAll('.mob-link');
+
+function toggleMenu() {
+    const open = mobileMenu.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+}
+
+navToggle.addEventListener('click', toggleMenu);
+mobLinks.forEach(l => l.addEventListener('click', () => {
+    if (mobileMenu.classList.contains('open')) toggleMenu();
+}));
+
+/* ----------------------------------------------------------------
+   9. SCROLL REVEALS — Motion inView
+---------------------------------------------------------------- */
+
+document.querySelectorAll('.rv').forEach(el => {
+    inView(el, () => {
+        animate(el,
+            { opacity: [0, 1], y: [38, 0] },
+            { duration: 0.85, easing: [0.25, 0, 0, 1] }
+        );
+    }, { amount: 0.18 });
+});
+
+document.querySelectorAll('[data-stagger-group]').forEach(group => {
+    inView(group, () => {
+        const items = group.querySelectorAll('[data-stagger-item]');
+        animate(items,
+            { opacity: [0, 1], y: [28, 0] },
+            { duration: 0.72, delay: stagger(0.065), easing: [0.25, 0, 0, 1] }
+        );
+    }, { amount: 0.12 });
+});
+
+/* ----------------------------------------------------------------
+   10. COUNTER — animate numbers
+---------------------------------------------------------------- */
+document.querySelectorAll('.stat-num[data-count]').forEach(el => {
+    const target = parseInt(el.dataset.count);
+    const suffix = el.dataset.suffix || '';
+
+    inView(el, () => {
+        animate(0, target, {
+            duration: 2.2,
+            easing: [0.25, 0, 0, 1],
+            onUpdate: v => { el.textContent = Math.round(v) + suffix; },
+        });
+    }, { amount: 0.6 });
+});
+
+/* ----------------------------------------------------------------
+   11. SERVICE CARDS — subtle GSAP parallax tilt on hover
+---------------------------------------------------------------- */
+document.querySelectorAll('.bento-card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+        const r   = card.getBoundingClientRect();
+        const px  = (e.clientX - r.left) / r.width  - 0.5;
+        const py  = (e.clientY - r.top)  / r.height - 0.5;
+        gsap.to(card, {
+            rotateY: px * 6,
+            rotateX: -py * 5,
+            duration: 0.5,
+            ease: 'power2.out',
+            transformPerspective: 800,
+        });
+    });
+    card.addEventListener('mouseleave', () => {
+        gsap.to(card, { rotateY: 0, rotateX: 0, duration: 0.7, ease: 'power3.out' });
+    });
+});
+
+/* ----------------------------------------------------------------
+   GLOBAL ERROR RECOVERY — if anything above crashed, make sure
+   the loader disappears and content is visible.
+---------------------------------------------------------------- */
+window.addEventListener('error', () => {
+    clearTimeout(window.__loaderTimer);
+    const l = document.getElementById('loader');
+    if (l) l.style.display = 'none';
+    document.documentElement.classList.remove('js-ready');
+});
+
+/* ----------------------------------------------------------------
+   12. WHATSAPP FORM
+---------------------------------------------------------------- */
+document.getElementById('contact-form').addEventListener('submit', e => {
+    e.preventDefault();
+    const name    = document.getElementById('field-name').value.trim();
+    const asunto  = document.getElementById('field-asunto').value;
+    const message = document.getElementById('field-message').value.trim();
+
+    if (!name || !message) return;
+
+    const phone = '528127304404';
+    const text  = encodeURIComponent(
+        `Hola J G Herrería y Automatizaciones.\n\nSoy *${name}*.\nMe interesa: *${asunto}*.\n\n*Descripción del proyecto:*\n${message}`
+    );
+    window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
+});
+
+/* ----------------------------------------------------------------
+   13. YEAR
+---------------------------------------------------------------- */
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* ----------------------------------------------------------------
+   14. GSAP — section horizontal accent lines (subtle)
+---------------------------------------------------------------- */
+gsap.utils.toArray('section').forEach(sec => {
+    gsap.fromTo(sec.querySelector('.sec-tag') || sec,
+        { opacity: 0, y: 15 },
+        {
+            opacity: 1, y: 0, duration: 0.7, ease: 'power3.out',
+            scrollTrigger: {
+                trigger: sec,
+                start: 'top 82%',
+                toggleActions: 'play none none none',
+            }
+        }
+    );
+});
+
+</script>
+
+</body>
+</html>
